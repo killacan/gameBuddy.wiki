@@ -1,1 +1,5 @@
-Background and overview page for our project. 
+# Background and Overview
+
+The idea for Game Buddy was born from frusteration with current systems for finding people to play with and the general toxicity of some gaming communities. Current solutions for getting together with other people to play games with are lacking. Random matchmaking will sometimes get you with toxic players or bad players, and it can be impossible in team based games to consistently find people to play with. It can also be hard to discover new communities to play with. 
+
+Game Buddy resolves this problem by having built in discovery mechanisms to find consistent people to play with, and with using the Riot API we are able to help facilitate connections between people of equal skill levels. Being able to connect with the same people, or avoid people with low ratings, either through toxicity or throwing games means that you will be able to more consistently have an enjoyable experience playing team based games. 
